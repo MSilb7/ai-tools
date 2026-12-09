@@ -1,7 +1,7 @@
 # Shared standing instructions
 
 `PROJECT_HANDOFF.md` is the canonical, provider-neutral source for continuous handoff
-readiness and early dashboard design alignment. Edit it here, not in a local copy.
+readiness, early dashboard design alignment and the conditional Cloudflare-hosted build-provider preference. Edit it here, not in a local copy.
 Like shared skills, installed instructions use the current checkout, including uncommitted edits.
 Keep the canonical checkout on `main`.
 
