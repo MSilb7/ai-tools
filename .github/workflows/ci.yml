@@ -25,3 +25,5 @@ jobs:
         run: node --test commands/compounding-templates/*.test.mjs
       - name: Crosscheck selector tests
         run: node --test skills/crosscheck/scripts/crosscheck-status.test.mjs
+      - name: Shared instruction installer tests
+        run: python3 -m unittest discover -s scripts -p 'test_install_instructions.py'

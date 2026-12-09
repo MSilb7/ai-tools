@@ -1,5 +1,12 @@
 # AGENTS.md — AI Tools
 
+## Shared standing instructions
+
+Read and follow [instructions/PROJECT_HANDOFF.md](instructions/PROJECT_HANDOFF.md), the canonical
+cross-project handoff and dashboard design-alignment rules. Installation and provider wiring are
+documented in [instructions/README.md](instructions/README.md); use `scripts/install-instructions.py`
+to connect both Codex and Claude without duplicating the rules.
+
 This repository is the canonical source for reusable AI-agent skills, supporting resources, and
 installation tooling. Claude Code and Codex are first-class targets. Keep reusable workflows
 compatible with the open Agent Skills format so other clients can adopt them with thin discovery
